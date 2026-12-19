@@ -1,217 +1,145 @@
 {
   "sponsor_ad": {
     "enabled": true,
-    "image_url": "https://placeholder.com",
-    "click_url": "https://github.com"
+    "image_url": "",
+    "click_url": ""
   },
   "channels": [
     {
       "id": "bd_1",
-      "name": "বৈশাখী টিভি",
+      "name": "একুশে টিভি (ETV)",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "m3u8",
-      "url": "https://boishakhitv.tv",
-      "logo": "https://wikimedia.org"
+      "url": "https://ekusheyserver.com/etvlivesn.m3u8",
+      "logo": ""
     },
     {
       "id": "bd_2",
-      "name": "বিটিভি ওয়ার্ল্ড",
+      "name": "বৈশাখী টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "m3u8",
-      "url": "https://cloudfront.net",
-      "logo": "https://wikimedia.org"
+      "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8",
+      "logo": ""
     },
     {
       "id": "bd_3",
-      "name": "মাদানী চ্যানেল বাংলা",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "m3u8",
-      "url": "https://madanichannel.tv",
-      "logo": "https://wikimedia.org"
-    },
-    {
-      "id": "bd_4",
-      "name": "সময় টিভি",
+      "name": "সময় টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
       "url": "UCxHoBXkY88Tb8z1Ssj6CWsQ",
-      "logo": "https://wikimedia.org"
+      "logo": ""
     },
     {
-      "id": "bd_5",
+      "id": "bd_4",
       "name": "যমুনা টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
       "url": "UCN6sm8iHiPd0cnoUardDAnw",
-      "logo": "https://wikimedia.org"
+      "logo": ""
     },
     {
-      "id": "bd_6",
+      "id": "bd_5",
       "name": "ইন্ডিপেন্ডেন্ট টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
       "url": "UCATUkaOHwO9EP_W87zCiPbA",
-      "logo": "https://wikimedia.org"
+      "logo": ""
     },
     {
-      "id": "bd_7",
+      "id": "bd_6",
       "name": "চ্যানেল ২৪",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
       "url": "UCHLqIOMPk20w-6cFgkA90jw",
-      "logo": "https://wikimedia.org"
+      "logo": ""
     },
     {
-      "id": "bd_8",
+      "id": "bd_7",
       "name": "একাত্তর টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
       "url": "UCtqvtAVmad5zywaziN6CbfA",
-      "logo": "https://wikimedia.org"
+      "logo": ""
     },
     {
-      "id": "bd_9",
+      "id": "bd_8",
       "name": "ডিবিসি নিউজ",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
       "url": "UCUvXoiDEKI8VZJrr58g4VAw",
-      "logo": "https://wikimedia.org"
+      "logo": ""
     },
     {
-      "id": "bd_10",
+      "id": "bd_9",
       "name": "নিউজ ২৪",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
       "url": "UCPREnbhKQP-hsVfsfKP-mCw",
-      "logo": "https://wikimedia.org"
-    },
-    {
-      "id": "bd_11",
-      "name": "বাংলাভিশন",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "youtube",
-      "url": "UCVV6gW5c9z0i78_I1K773_A",
-      "logo": "https://wikimedia.org"
-    },
-    {
-      "id": "bd_12",
-      "name": "দীপ্ত টিভি",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "youtube",
-      "url": "UC8Kx3-q2tA9vG1V3gG_wM5Q",
-      "logo": "https://wikimedia.org"
-    },
-    {
-      "id": "bd_13",
-      "name": "এনটিভি",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "youtube",
-      "url": "UCUDtY8966s1M6k9P713oZ9w",
-      "logo": "https://wikimedia.org"
-    },
-    {
-      "id": "bd_14",
-      "name": "আরটিভি",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "youtube",
-      "url": "UC2P5Fd5g41z3s0583n_C77w",
-      "logo": "https://wikimedia.org"
-    },
-    {
-      "id": "bd_15",
-      "name": "চ্যানেল আই",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "youtube",
-      "url": "UC8ncXUG3_1Y1_8s8zK_oY5A",
-      "logo": "https://wikimedia.org"
+      "logo": ""
     },
     {
       "id": "intl_1",
       "name": "আল জাজিরা ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://getaj.net",
-      "logo": "https://wikimedia.org"
+      "type": "youtube",
+      "url": "UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "logo": ""
     },
     {
       "id": "intl_2",
       "name": "ডয়চে ভেলে (DW)",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://akamaized.net",
-      "logo": "https://wikimedia.org"
+      "type": "youtube",
+      "url": "UCknLrEdhRCp1aegoMqRaCZg",
+      "logo": ""
     },
     {
       "id": "intl_3",
       "name": "ফ্রান্স ২৪ ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://france24.com",
-      "logo": "https://wikimedia.org"
+      "type": "youtube",
+      "url": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "logo": ""
     },
     {
       "id": "intl_4",
       "name": "টিআরটি ওয়ার্ল্ড",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://trt.com.tr",
-      "logo": "https://wikimedia.org"
+      "type": "youtube",
+      "url": "UC7fWeaHhqgM4Ry-RMpM2YYw",
+      "logo": ""
     },
     {
       "id": "intl_5",
-      "name": "এনএইচকে ওয়ার্ল্ড",
+      "name": "স্কাই নিউজ",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://akamaized.net",
-      "logo": "https://wikimedia.org"
-    },
-    {
-      "id": "intl_6",
-      "name": "নাসা টিভি",
-      "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://akamaized.net",
-      "logo": "https://wikimedia.org"
+      "type": "youtube",
+      "url": "UCoMdktPbSTixAyNGwb-UYkQ",
+      "logo": ""
     },
     {
       "id": "cs_1",
       "name": "রেড বুল টিভি",
       "category": "কার্টুন ও খেলাধুলা",
-      "type": "m3u8",
-      "url": "https://akamaized.net",
-      "logo": "https://wikimedia.org"
+      "type": "youtube",
+      "url": "UCblfuW_4rakIf2h6aqANefA",
+      "logo": ""
     },
     {
       "id": "cs_2",
-      "name": "টি-স্পোর্টস লাইভ",
+      "name": "ফিফা (FIFA)",
       "category": "কার্টুন ও খেলাধুলা",
       "type": "youtube",
-      "url": "UC22ZhDCQxS5uVnPqaX8SZCw",
-      "logo": "https://wikimedia.org"
+      "url": "UCpcTrCXblq78GZrTUTLWeBw",
+      "logo": ""
     },
     {
       "id": "cs_3",
-      "name": "টম অ্যান্ড জেরি লাইভ",
-      "category": "কার্টুন ও খেলাধুলা",
-      "type": "youtube",
-      "url": "UC9trsD1jCTXXtN3xIOIU8ei",
-      "logo": "https://wikimedia.org"
-    },
-    {
-      "id": "cs_4",
       "name": "মাশা অ্যান্ড দ্য বিয়ার",
       "category": "কার্টুন ও খেলাধুলা",
       "type": "youtube",
       "url": "UCu59yAFE8fM0sVNtzR4rwXA",
-      "logo": "https://wikimedia.org"
-    },
-    {
-      "id": "cs_5",
-      "name": "সনি আট কার্টুন",
-      "category": "কার্টুন ও খেলাধুলা",
-      "type": "youtube",
-      "url": "UC6-F5tO8uklgE9Zy8IvbdFw",
-      "logo": "https://wikimedia.org"
+      "logo": ""
     }
   ]
 }
