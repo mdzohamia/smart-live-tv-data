@@ -77,52 +77,52 @@
       "url": "UCUvXoiDEKI8VZJrr58g4VAw",
       "logo": ""
     },
-    {
+  
+          {
       "id": "intl_1",
       "name": "আল জাজিরা ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://getaj.net",
+      "type": "youtube",
+      "url": "UCNye-wNBqNL5ZzHSJj3l8Bg",
       "logo": ""
     },
     {
       "id": "intl_2",
       "name": "ডয়চে ভেলে (DW)",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://akamaized.net",
+      "type": "youtube",
+      "url": "UCknLrEdhRCp1aegoMqRaCZg",
       "logo": ""
     },
     {
       "id": "intl_3",
       "name": "ফ্রান্স ২৪ ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://france24.com",
+      "type": "youtube",
+      "url": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
       "logo": ""
     },
     {
       "id": "intl_4",
       "name": "টিআরটি ওয়ার্ল্ড",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://trt.com.tr",
+      "type": "youtube",
+      "url": "UC7fWeaHhqgM4Ry-RMpM2YYw",
       "logo": ""
     },
     {
       "id": "intl_5",
-      "name": "নাসা টিভি",
+      "name": "এবিপি আনন্দ (বাংলা)",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://akamaized.net",
+      "type": "youtube",
+      "url": "UCv3rFzn-GHGtqzXiaq3sWNg",
       "logo": ""
-    },
-    {
+    },    {
       "id": "cs_1",
-      "name": "রেড বুল টিভি",
+      "name": "বেবি শার্ক টিভি (Kids)",
       "category": "কার্টুন ও খেলাধুলা",
-      "type": "m3u8",
-      "url": "https://akamaized.net",
+      "type": "youtube",
+      "url": "UCcdwLMPsaU2ezNSJU1nFoBQ",
       "logo": ""
     },
     {
@@ -135,11 +135,14 @@
     },
     {
       "id": "cs_3",
-      "name": "সনি আট কার্টুন",
+      "name": "আল জাজিরা ডকুমেন্টারি",
       "category": "কার্টুন ও খেলাধুলা",
       "type": "youtube",
-      "url": "UC6-F5tO8uklgE9Zy8IvbdFw",
+      "url": "UC8Su5vZCXWRag13H53zWVwA",
       "logo": ""
+    }
+
+
     }
   ]
 }
