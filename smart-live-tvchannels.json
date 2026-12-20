@@ -10,19 +10,11 @@
       "name": "একুশে টিভি (ETV)",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "m3u8",
-      "url": "https://ekusheyserver.com/etvlivesn.m3u8",
+      "url": "https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream2.m3u8",
       "logo": ""
     },
     {
       "id": "bd_2",
-      "name": "বৈশাখী টিভি",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "m3u8",
-      "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8",
-      "logo": ""
-    },
-    {
-      "id": "bd_3",
       "name": "সময় টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -30,7 +22,7 @@
       "logo": ""
     },
     {
-      "id": "bd_4",
+      "id": "bd_3",
       "name": "যমুনা টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -38,7 +30,7 @@
       "logo": ""
     },
     {
-      "id": "bd_5",
+      "id": "bd_4",
       "name": "ইন্ডিপেন্ডেন্ট টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -46,7 +38,7 @@
       "logo": ""
     },
     {
-      "id": "bd_6",
+      "id": "bd_5",
       "name": "চ্যানেল ২৪",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -54,7 +46,7 @@
       "logo": ""
     },
     {
-      "id": "bd_7",
+      "id": "bd_6",
       "name": "একাত্তর টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -62,7 +54,7 @@
       "logo": ""
     },
     {
-      "id": "bd_8",
+      "id": "bd_7",
       "name": "ডিবিসি নিউজ",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -70,11 +62,11 @@
       "logo": ""
     },
     {
-      "id": "bd_9",
-      "name": "নিউজ ২৪",
+      "id": "bd_8",
+      "name": "বৈশাখী টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
-      "url": "UCPREnbhKQP-hsVfsfKP-mCw",
+      "url": "UC2P5Fd5g41z3s0583n_C77w",
       "logo": ""
     },
     {
@@ -111,34 +103,34 @@
     },
     {
       "id": "intl_5",
-      "name": "স্কাই নিউজ",
+      "name": "নাসা টিভি (NASA)",
       "category": "আন্তর্জাতিক চ্যানেল",
       "type": "youtube",
-      "url": "UCoMdktPbSTixAyNGwb-UYkQ",
+      "url": "UCLA_DiR1FfKNvjuUpBHmylQ",
       "logo": ""
     },
     {
       "id": "cs_1",
-      "name": "রেড বুল টিভি",
+      "name": "লুনি টিউনস (Looney Tunes)",
       "category": "কার্টুন ও খেলাধুলা",
       "type": "youtube",
-      "url": "UCblfuW_4rakIf2h6aqANefA",
+      "url": "UC9trsD1jCTXXtN3xIOIU8ei",
       "logo": ""
     },
     {
       "id": "cs_2",
-      "name": "ফিফা (FIFA)",
+      "name": "টকিং টম (Talking Tom)",
       "category": "কার্টুন ও খেলাধুলা",
       "type": "youtube",
-      "url": "UCpcTrCXblq78GZrTUTLWeBw",
+      "url": "UCcdwLMPsaU2ezNSJU1nFoBQ",
       "logo": ""
     },
     {
       "id": "cs_3",
-      "name": "মাশা অ্যান্ড দ্য বিয়ার",
+      "name": "অলিম্পিক (Olympics)",
       "category": "কার্টুন ও খেলাধুলা",
       "type": "youtube",
-      "url": "UCu59yAFE8fM0sVNtzR4rwXA",
+      "url": "UCTl3QQTvqHFjurroKxexy2Q",
       "logo": ""
     }
   ]
