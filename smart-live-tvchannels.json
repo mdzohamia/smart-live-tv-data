@@ -7,14 +7,6 @@
   "channels": [
     {
       "id": "bd_1",
-      "name": "একুশে টিভি (ETV)",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "m3u8",
-      "url": "https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream2.m3u8",
-      "logo": ""
-    },
-    {
-      "id": "bd_2",
       "name": "সময় টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -22,7 +14,7 @@
       "logo": ""
     },
     {
-      "id": "bd_3",
+      "id": "bd_2",
       "name": "যমুনা টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -30,7 +22,7 @@
       "logo": ""
     },
     {
-      "id": "bd_4",
+      "id": "bd_3",
       "name": "ইন্ডিপেন্ডেন্ট টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -38,7 +30,7 @@
       "logo": ""
     },
     {
-      "id": "bd_5",
+      "id": "bd_4",
       "name": "চ্যানেল ২৪",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -46,7 +38,7 @@
       "logo": ""
     },
     {
-      "id": "bd_6",
+      "id": "bd_5",
       "name": "একাত্তর টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -54,7 +46,7 @@
       "logo": ""
     },
     {
-      "id": "bd_7",
+      "id": "bd_6",
       "name": "ডিবিসি নিউজ",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -62,63 +54,47 @@
       "logo": ""
     },
     {
-      "id": "bd_8",
-      "name": "মাদানী চ্যানেল বাংলা",
+      "id": "bd_7",
+      "name": "একুশে টিভি (ETV)",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "m3u8",
-      "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8",
+      "url": "https://ekusheyserver.com",
       "logo": ""
     },
     {
       "id": "intl_1",
       "name": "আল জাজিরা ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://live-hls-web-aje.getaj.net/AJE/index.m3u8",
+      "type": "youtube",
+      "url": "UCNye-wNBqNL5ZzHSJj3l8Bg",
       "logo": ""
     },
     {
       "id": "intl_2",
       "name": "ডয়চে ভেলে (DW)",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
+      "type": "youtube",
+      "url": "UCknLrEdhRCp1aegoMqRaCZg",
       "logo": ""
     },
     {
       "id": "intl_3",
       "name": "ফ্রান্স ২৪ ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://stream.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
+      "type": "youtube",
+      "url": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
       "logo": ""
     },
     {
       "id": "intl_4",
       "name": "টিআরটি ওয়ার্ল্ড",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
-      "logo": ""
-    },
-    {
-      "id": "intl_5",
-      "name": "নাসা টিভি (NASA)",
-      "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8",
+      "type": "youtube",
+      "url": "UC7fWeaHhqgM4Ry-RMpM2YYw",
       "logo": ""
     },
     {
       "id": "cs_1",
-      "name": "রেড বুল টিভি (Sports)",
-      "category": "কার্টুন ও খেলাধুলা",
-      "type": "m3u8",
-      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
-      "logo": ""
-    },
-    {
-      "id": "cs_2",
       "name": "বেবি শার্ক টিভি (Kids)",
       "category": "কার্টুন ও খেলাধুলা",
       "type": "youtube",
@@ -126,7 +102,7 @@
       "logo": ""
     },
     {
-      "id": "cs_3",
+      "id": "cs_2",
       "name": "মাশা অ্যান্ড দ্য বিয়ার",
       "category": "কার্টুন ও খেলাধুলা",
       "type": "youtube",
