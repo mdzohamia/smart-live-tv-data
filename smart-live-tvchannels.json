@@ -63,63 +63,63 @@
     },
     {
       "id": "bd_8",
-      "name": "বৈশাখী টিভি",
+      "name": "মাদানী চ্যানেল বাংলা",
       "category": "বাংলাদেশী চ্যানেল",
-      "type": "youtube",
-      "url": "UC2P5Fd5g41z3s0583n_C77w",
+      "type": "m3u8",
+      "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8",
       "logo": ""
     },
     {
       "id": "intl_1",
       "name": "আল জাজিরা ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "type": "m3u8",
+      "url": "https://live-hls-web-aje.getaj.net/AJE/index.m3u8",
       "logo": ""
     },
     {
       "id": "intl_2",
       "name": "ডয়চে ভেলে (DW)",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCknLrEdhRCp1aegoMqRaCZg",
+      "type": "m3u8",
+      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
       "logo": ""
     },
     {
       "id": "intl_3",
       "name": "ফ্রান্স ২৪ ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "type": "m3u8",
+      "url": "https://stream.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
       "logo": ""
     },
     {
       "id": "intl_4",
       "name": "টিআরটি ওয়ার্ল্ড",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UC7fWeaHhqgM4Ry-RMpM2YYw",
+      "type": "m3u8",
+      "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
       "logo": ""
     },
     {
       "id": "intl_5",
       "name": "নাসা টিভি (NASA)",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "type": "m3u8",
+      "url": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8",
       "logo": ""
     },
     {
       "id": "cs_1",
-      "name": "লুনি টিউনস (Looney Tunes)",
+      "name": "রেড বুল টিভি (Sports)",
       "category": "কার্টুন ও খেলাধুলা",
-      "type": "youtube",
-      "url": "UC9trsD1jCTXXtN3xIOIU8ei",
+      "type": "m3u8",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
       "logo": ""
     },
     {
       "id": "cs_2",
-      "name": "টকিং টম (Talking Tom)",
+      "name": "বেবি শার্ক টিভি (Kids)",
       "category": "কার্টুন ও খেলাধুলা",
       "type": "youtube",
       "url": "UCcdwLMPsaU2ezNSJU1nFoBQ",
@@ -127,10 +127,10 @@
     },
     {
       "id": "cs_3",
-      "name": "অলিম্পিক (Olympics)",
+      "name": "মাশা অ্যান্ড দ্য বিয়ার",
       "category": "কার্টুন ও খেলাধুলা",
       "type": "youtube",
-      "url": "UCTl3QQTvqHFjurroKxexy2Q",
+      "url": "UCu59yAFE8fM0sVNtzR4rwXA",
       "logo": ""
     }
   ]
