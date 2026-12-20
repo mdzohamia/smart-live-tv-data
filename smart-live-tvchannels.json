@@ -1,28 +1,44 @@
 {
   "sponsor_ad": {
     "enabled": true,
-    "image_url": "",
-    "click_url": ""
+    "image_url": "https://placeholder.com",
+    "click_url": "https://github.com"
   },
   "channels": [
     {
       "id": "bd_1",
-      "name": "একুশে টিভি (ETV)",
+      "name": "বৈশাখী টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "m3u8",
-      "url": "https://https://ekusheyserver.com.m3u8",
+      "url": "https://sonarbanglatv.com",
       "logo": ""
     },
     {
       "id": "bd_2",
-      "name": "সময় টিভি",
+      "name": "একুশে টিভি (ETV)",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "m3u8",
+      "url": "https://ekusheyserver.com",
+      "logo": ""
+    },
+    {
+      "id": "bd_3",
+      "name": "মাদানী চ্যানেল বাংলা",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "m3u8",
+      "url": "https://madanichannel.tv",
+      "logo": ""
+    },
+    {
+      "id": "bd_4",
+      "name": "সময় টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
       "url": "UCxHoBXkY88Tb8z1Ssj6CWsQ",
       "logo": ""
     },
     {
-      "id": "bd_3",
+      "id": "bd_5",
       "name": "যমুনা টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -30,7 +46,7 @@
       "logo": ""
     },
     {
-      "id": "bd_4",
+      "id": "bd_6",
       "name": "ইন্ডিপেন্ডেন্ট টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -38,7 +54,7 @@
       "logo": ""
     },
     {
-      "id": "bd_5",
+      "id": "bd_7",
       "name": "চ্যানেল ২৪",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -46,7 +62,7 @@
       "logo": ""
     },
     {
-      "id": "bd_6",
+      "id": "bd_8",
       "name": "একাত্তর টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -54,7 +70,7 @@
       "logo": ""
     },
     {
-      "id": "bd_7",
+      "id": "bd_9",
       "name": "ডিবিসি নিউজ",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -62,75 +78,67 @@
       "logo": ""
     },
     {
-      "id": "bd_8",
-      "name": "বৈশাখী টিভি",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "youtube",
-      "url": "UC2P5Fd5g41z3s0583n_C77w",
-      "logo": ""
-    },
-    {
       "id": "intl_1",
       "name": "আল জাজিরা ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "type": "m3u8",
+      "url": "https://getaj.net",
       "logo": ""
     },
     {
       "id": "intl_2",
       "name": "ডয়চে ভেলে (DW)",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCknLrEdhRCp1aegoMqRaCZg",
+      "type": "m3u8",
+      "url": "https://akamaized.net",
       "logo": ""
     },
     {
       "id": "intl_3",
       "name": "ফ্রান্স ২৪ ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "type": "m3u8",
+      "url": "https://france24.com",
       "logo": ""
     },
     {
       "id": "intl_4",
       "name": "টিআরটি ওয়ার্ল্ড",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UC7fWeaHhqgM4Ry-RMpM2YYw",
+      "type": "m3u8",
+      "url": "https://trt.com.tr",
       "logo": ""
     },
     {
       "id": "intl_5",
-      "name": "নাসা টিভি (NASA)",
+      "name": "নাসা টিভি",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "type": "m3u8",
+      "url": "https://akamaized.net",
       "logo": ""
     },
     {
       "id": "cs_1",
-      "name": "লুনি টিউনস (Looney Tunes)",
+      "name": "রেড বুল টিভি",
       "category": "কার্টুন ও খেলাধুলা",
-      "type": "youtube",
-      "url": "UC9trsD1jCTXXtN3xIOIU8ei",
+      "type": "m3u8",
+      "url": "https://akamaized.net",
       "logo": ""
     },
     {
       "id": "cs_2",
-      "name": "টকিং টম (Talking Tom)",
+      "name": "মাশা অ্যান্ড দ্য বিয়ার",
       "category": "কার্টুন ও খেলাধুলা",
       "type": "youtube",
-      "url": "UCcdwLMPsaU2ezNSJU1nFoBQ",
+      "url": "UCu59yAFE8fM0sVNtzR4rwXA",
       "logo": ""
     },
     {
       "id": "cs_3",
-      "name": "অলিম্পিক (Olympics)",
+      "name": "সনি আট কার্টুন",
       "category": "কার্টুন ও খেলাধুলা",
       "type": "youtube",
-      "url": "UCTl3QQTvqHFjurroKxexy2Q",
+      "url": "UC6-F5tO8uklgE9Zy8IvbdFw",
       "logo": ""
     }
   ]
