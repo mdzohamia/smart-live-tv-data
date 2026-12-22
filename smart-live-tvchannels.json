@@ -71,30 +71,7 @@
       "url": "UCUvXoiDEKI8VZJrr58g4VAw",
       "logo": ""
     },
-      {
-      "id": "bd_10",
-      "name": "আরটিভি (RTV)",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "youtube",
-      "url": "UC2P5Fd5g41z3s0583n_C77w",
-      "logo": ""
-    },
-    {
-      "id": "bd_11",
-      "name": "বাংলাভিশন (Banglavision)",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "youtube",
-      "url": "UCf1J4h9_p1t8B9-kM7i5D_w",
-      "logo": ""
-    },
-    {
-      "id": "bd_12",
-      "name": "এটিএন নিউজ (ATN News)",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "youtube",
-      "url": "UCKl530-9fE1W3m3b7g-v2Vw",
-      "logo": ""
-    },
+      
     {
       "id": "intl_6",
       "name": "সিএনএন নিউজ ১৮ (CNN-News18)",
