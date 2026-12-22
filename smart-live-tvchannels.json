@@ -5,6 +5,22 @@
     "click_url": "https://github.com"
   },
   "channels": [
+{
+      "id": "bd_4",
+      "name": "সময় টিভি",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "youtube",
+      "url": "UCxHoBXkY88Tb8z1Ssj6CWsQ",
+      "logo": ""
+    },
+    {
+      "id": "bd_5",
+      "name": "যমুনা টিভি",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "youtube",
+      "url": "UCN6sm8iHiPd0cnoUardDAnw",
+      "logo": ""
+    },
     
     {
       "id": "bd_2",
@@ -22,22 +38,7 @@
       "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8",
       "logo": ""
     },
-    {
-      "id": "bd_4",
-      "name": "সময় টিভি",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "youtube",
-      "url": "UCxHoBXkY88Tb8z1Ssj6CWsQ",
-      "logo": ""
-    },
-    {
-      "id": "bd_5",
-      "name": "যমুনা টিভি",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "youtube",
-      "url": "UCN6sm8iHiPd0cnoUardDAnw",
-      "logo": ""
-    },
+    
     {
       "id": "bd_6",
       "name": "ইন্ডিপেন্ডেন্ট টিভি",
