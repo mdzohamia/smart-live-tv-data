@@ -145,6 +145,23 @@
       "url": "UCknLrEdhRCp1aegoMqRaCZg",
       "logo": ""
     },
+        {
+      "id": "isl_1",
+      "name": "মক্কা লাইভ (Makkah Live)",
+      "category": "ইসলামিক চ্যানেল",
+      "type": "m3u8",
+      "url": "REPLACE_MAKKAH",
+      "logo": ""
+    },
+    {
+      "id": "isl_2",
+      "name": "মদিনা লাইভ (Madinah Live)",
+      "category": "ইসলামিক চ্যানেল",
+      "type": "m3u8",
+      "url": "REPLACE_MADINAH",
+      "logo": ""
+    },
+
     {
       "id": "intl_3",
       "name": "ফ্রান্স ২৪ ইংলিশ",
