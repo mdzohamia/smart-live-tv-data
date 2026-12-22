@@ -145,22 +145,23 @@
       "url": "UCknLrEdhRCp1aegoMqRaCZg",
       "logo": ""
     },
-        {
+           {
       "id": "isl_1",
       "name": "মক্কা লাইভ (Makkah Live)",
       "category": "ইসলামিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
+      "type": "youtube",
+      "url": "UCos52azQNBgW63_9uDJoPDA",
       "logo": ""
     },
     {
       "id": "isl_2",
       "name": "মদিনা লাইভ (Madinah Live)",
       "category": "ইসলামিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
+      "type": "youtube",
+      "url": "UCROKYPjphbhygtAqNFTb49A",
       "logo": ""
     },
+
 
     {
       "id": "intl_3",
