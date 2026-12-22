@@ -71,7 +71,79 @@
       "url": "UCUvXoiDEKI8VZJrr58g4VAw",
       "logo": ""
     },
-  
+      {
+      "id": "bd_10",
+      "name": "আরটিভি (RTV)",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "youtube",
+      "url": "UC2P5Fd5g41z3s0583n_C77w",
+      "logo": ""
+    },
+    {
+      "id": "bd_11",
+      "name": "বাংলাভিশন (Banglavision)",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "youtube",
+      "url": "UCf1J4h9_p1t8B9-kM7i5D_w",
+      "logo": ""
+    },
+    {
+      "id": "bd_12",
+      "name": "এটিএন নিউজ (ATN News)",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "youtube",
+      "url": "UCKl530-9fE1W3m3b7g-v2Vw",
+      "logo": ""
+    },
+    {
+      "id": "intl_6",
+      "name": "সিএনএন নিউজ ১৮ (CNN-News18)",
+      "category": "আন্তর্জাতিক চ্যানেল",
+      "type": "youtube",
+      "url": "UCef1-8eOpJgud7szVPlZQAQ",
+      "logo": ""
+    },
+    {
+      "id": "intl_7",
+      "name": "উইওন নিউজ (WION)",
+      "category": "আন্তর্জাতিক চ্যানেল",
+      "type": "youtube",
+      "url": "UC_gUM8rL-Lrg6O3adPW9K1g",
+      "logo": ""
+    },
+    {
+      "id": "intl_8",
+      "name": "ইন্ডিয়া টুডে (India Today)",
+      "category": "আন্তর্জাতিক চ্যানেল",
+      "type": "youtube",
+      "url": "UCYPvAwZP8pZhSMW8qs7cVCw",
+      "logo": ""
+    },
+    {
+      "id": "cs_4",
+      "name": "অলিম্পিক চ্যানেল (Olympics)",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube",
+      "url": "UCTl3QQTvqHFjurroKxexy2Q",
+      "logo": ""
+    },
+    {
+      "id": "cs_5",
+      "name": "মোটো জিপি (MotoGP)",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube",
+      "url": "UC8pYaQzbBBXg9GjLWaphfYs",
+      "logo": ""
+    },
+    {
+      "id": "cs_6",
+      "name": "কোকোমেলন (CoComelon)",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube",
+      "url": "UCbCmjCuTUZos6Inko4u57UQ",
+      "logo": ""
+    }
+
           {
       "id": "intl_1",
       "name": "আল জাজিরা ইংলিশ",
