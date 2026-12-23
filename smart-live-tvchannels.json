@@ -1,46 +1,44 @@
 {
   "sponsor_ad": {
     "enabled": true,
-    "image_url": "https://placeholder.com",
-    "click_url": "https://github.com"
+    "image_url": "",
+    "click_url": ""
   },
   "channels": [
-{
-      "id": "bd_4",
-      "name": "সময় টিভি",
+    {
+      "id": "bd_1",
+      "name": "সময় টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
       "url": "UCxHoBXkY88Tb8z1Ssj6CWsQ",
       "logo": ""
     },
     {
-      "id": "bd_5",
+      "id": "bd_2",
       "name": "যমুনা টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
       "url": "UCN6sm8iHiPd0cnoUardDAnw",
       "logo": ""
     },
-    
     {
-      "id": "bd_2",
+      "id": "bd_3",
       "name": "একুশে টিভি (ETV)",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "m3u8",
-      "url": "https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream2.m3u8",
-      "logo": ""
+      "url": "https://ekusheyserver.com",
+      "logo": "https://imgur.com"
     },
     {
-      "id": "bd_3",
+      "id": "bd_4",
       "name": "মাদানী চ্যানেল বাংলা",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "m3u8",
-      "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8",
-      "logo": ""
+      "url": "https://madanichannel.tv",
+      "logo": "https://imgur.com"
     },
-    
     {
-      "id": "bd_6",
+      "id": "bd_5",
       "name": "ইন্ডিপেন্ডেন্ট টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -48,7 +46,7 @@
       "logo": ""
     },
     {
-      "id": "bd_7",
+      "id": "bd_6",
       "name": "চ্যানেল ২৪",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -56,7 +54,7 @@
       "logo": ""
     },
     {
-      "id": "bd_8",
+      "id": "bd_7",
       "name": "একাত্তর টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -64,154 +62,60 @@
       "logo": ""
     },
     {
-      "id": "bd_9",
+      "id": "bd_8",
       "name": "ডিবিসি নিউজ",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
       "url": "UCUvXoiDEKI8VZJrr58g4VAw",
       "logo": ""
     },
-        {
-      "id": "bd_10",
-      "name": "দীপ্ত টিভি (Deepto TV)",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "youtube",
-      "url": "UC8uzDYcztPf-fICdGTowAAA",
-      "logo": ""
-    },
-
     {
-      "id": "intl_6",
-      "name": "সিএনএন নিউজ ১৮ (CNN-News18)",
-      "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCef1-8eOpJgud7szVPlZQAQ",
-      "logo": ""
+      "id": "isl_1",
+      "name": "Peace TV Bangla",
+      "category": "ইসলামিক চ্যানেল",
+      "type": "m3u8",
+      "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8",
+      "logo": "https://imgur.com"
     },
     {
-      "id": "intl_7",
-      "name": "উইওন নিউজ (WION)",
-      "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UC_gUM8rL-Lrg6O3adPW9K1g",
-      "logo": ""
-    },
-    {
-      "id": "intl_8",
-      "name": "ইন্ডিয়া টুডে (India Today)",
-      "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCYPvAwZP8pZhSMW8qs7cVCw",
-      "logo": ""
-    },
-    {
-      "id": "cs_4",
-      "name": "অলিম্পিক চ্যানেল (Olympics)",
-      "category": "কার্টুন ও খেলাধুলা",
-      "type": "youtube",
-      "url": "UCTl3QQTvqHFjurroKxexy2Q",
-      "logo": ""
-    },
-    {
-      "id": "cs_5",
-      "name": "মোটো জিপি (MotoGP)",
-      "category": "কার্টুন ও খেলাধুলা",
-      "type": "youtube",
-      "url": "UC8pYaQzbBBXg9GjLWaphfYs",
-      "logo": ""
-    },
-    {
-      "id": "cs_6",
-      "name": "কোকোমেলন (CoComelon)",
-      "category": "কার্টুন ও খেলাধুলা",
-      "type": "youtube",
-      "url": "UCbCmjCuTUZos6Inko4u57UQ",
-      "logo": ""
-    },
-
-          {
       "id": "intl_1",
       "name": "আল জাজিরা ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "type": "m3u8",
+      "url": "https://live-hls-web-aje.getaj.net/AJE/index.m3u8",
       "logo": ""
     },
     {
       "id": "intl_2",
       "name": "ডয়চে ভেলে (DW)",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCknLrEdhRCp1aegoMqRaCZg",
+      "type": "m3u8",
+      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
       "logo": ""
     },
-           {
-      "id": "isl_1",
-      "name": "মক্কা লাইভ (Makkah Live)",
-      "category": "ইসলামিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCos52azQNBgW63_9uDJoPDA",
-      "logo": ""
-    },
-    {
-      "id": "isl_2",
-      "name": "মদিনা লাইভ (Madinah Live)",
-      "category": "ইসলামিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCROKYPjphbhygtAqNFTb49A",
-      "logo": ""
-    },
-
-
     {
       "id": "intl_3",
       "name": "ফ্রান্স ২৪ ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "type": "m3u8",
+      "url": "https://static.france24.com/live/F24_EN_HI_HLS/live_web.m3u8",
       "logo": ""
     },
     {
       "id": "intl_4",
       "name": "টিআরটি ওয়ার্ল্ড",
       "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UC7fWeaHhqgM4Ry-RMpM2YYw",
+      "type": "m3u8",
+      "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
       "logo": ""
     },
     {
-      "id": "intl_5",
-      "name": "এবিপি আনন্দ (বাংলা)",
-      "category": "আন্তর্জাতিক চ্যানেল",
-      "type": "youtube",
-      "url": "UCv3rFzn-GHGtqzXiaq3sWNg",
-      "logo": ""
-    },    {
       "id": "cs_1",
-      "name": "বেবি শার্ক টিভি (Kids)",
+      "name": "Red Bull TV (Sports)",
       "category": "কার্টুন ও খেলাধুলা",
-      "type": "youtube",
-      "url": "UCcdwLMPsaU2ezNSJU1nFoBQ",
-      "logo": ""
-    },
-    {
-      "id": "cs_2",
-      "name": "মাশা অ্যান্ড দ্য বিয়ার",
-      "category": "কার্টুন ও খেলাধুলা",
-      "type": "youtube",
-      "url": "UCu59yAFE8fM0sVNtzR4rwXA",
-      "logo": ""
-    },
-    {
-      "id": "cs_3",
-      "name": "আল জাজিরা ডকুমেন্টারি",
-      "category": "কার্টুন ও খেলাধুলা",
-      "type": "youtube",
-      "url": "UC8Su5vZCXWRag13H53zWVwA",
+      "type": "m3u8",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
       "logo": ""
     }
-
-
-    
   ]
 }
