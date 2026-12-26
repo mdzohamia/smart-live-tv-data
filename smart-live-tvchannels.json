@@ -61,14 +61,15 @@
       "url": "UCtqvtAVmad5zywaziN6CbfA",
       "logo": ""
     },
-    {
-      "id": "bd_9",
-      "name": "বৈশাখী টিভি",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "m3u8",
-      "url": "https://bd.jagobd.com:444/live-orgin/boishakhitv-org.stream/chunks.m3u8",
-      "logo": ""
-    },
+   {
+  "id": "bd_etv",
+  "name": "বৈশাখী টিভি (Boishakhi tv)",
+  "category": "বাংলাদেশী চ্যানেল",
+  "type": "m3u8",
+  "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8",
+  "logo": ""
+},
+
 
 {
   "id": "bd_etv",
