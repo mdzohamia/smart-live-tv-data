@@ -62,7 +62,7 @@
       "logo": ""
     },
    {
-  "id": "bd_etv",
+  "id": "bd_8",
   "name": "বৈশাখী টিভি (Boishakhi tv)",
   "category": "বাংলাদেশী চ্যানেল",
   "type": "m3u8",
@@ -72,7 +72,7 @@
 
 
 {
-  "id": "bd_etv",
+  "id": "bd_9",
   "name": "আনন্দ টিভি (Ananda tv)",
   "category": "বাংলাদেশী চ্যানেল",
   "type": "m3u8",
@@ -80,7 +80,7 @@
   "logo": ""
 },
 {
-  "id": "bd_etv",
+  "id": "bd_10",
   "name": "মুভি বাংলা (muvi bangla)",
   "category": "বাংলাদেশী চ্যানেল",
   "type": "m3u8",
@@ -89,7 +89,7 @@
 },
     
     {
-      "id": "bd_8",
+      "id": "bd_11",
       "name": "ডিবিসি নিউজ",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
@@ -97,7 +97,7 @@
       "logo": ""
     },
     {
-      "id": "isl_1",
+      "id": "isl_50",
       "name": "Peace TV Bangla",
       "category": "ইসলামিক চ্যানেল",
       "type": "m3u8",
@@ -105,7 +105,7 @@
       "logo": ""
     },
     {
-      "id": "intl_1",
+      "id": "intl_51",
       "name": "আল জাজিরা ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
       "type": "m3u8",
@@ -113,7 +113,7 @@
       "logo": ""
     },
     {
-      "id": "intl_2",
+      "id": "intl_52",
       "name": "ডয়চে ভেলে (DW)",
       "category": "আন্তর্জাতিক চ্যানেল",
       "type": "m3u8",
@@ -121,7 +121,7 @@
       "logo": ""
     },
     {
-      "id": "intl_3",
+      "id": "intl_53",
       "name": "ফ্রান্স ২৪ ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
       "type": "m3u8",
@@ -129,7 +129,7 @@
       "logo": ""
     },
     {
-      "id": "intl_4",
+      "id": "intl_54",
       "name": "টিআরটি ওয়ার্ল্ড",
       "category": "আন্তর্জাতিক চ্যানেল",
       "type": "m3u8",
@@ -137,7 +137,7 @@
       "logo": ""
     },
     {
-      "id": "cs_1",
+      "id": "cs_55",
       "name": "Red Bull TV (Sports)",
       "category": "কার্টুন ও খেলাধুলা",
       "type": "m3u8",
