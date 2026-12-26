@@ -63,6 +63,15 @@
       "logo": ""
     },
     {
+      "id": "bd_9",
+      "name": "বৈশাখী টিভি",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "m3u8",
+      "url": "https://bd.jagobd.com:444/live-orgin/boishakhitv-org.stream/chunks.m3u8",
+      "logo": ""
+    },
+
+    {
       "id": "bd_8",
       "name": "ডিবিসি নিউজ",
       "category": "বাংলাদেশী চ্যানেল",
@@ -76,7 +85,7 @@
       "category": "ইসলামিক চ্যানেল",
       "type": "m3u8",
       "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8",
-      "logo": "https://imgur.com"
+      "logo": ""
     },
     {
       "id": "intl_1",
