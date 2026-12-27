@@ -54,6 +54,14 @@
       "logo": ""
     },
     {
+    ‎  "id": "bd_20",
+‎      "name": "মাই টিভি (MY TV)",
+‎      "category": "বাংলাদেশী চ্যানেল",
+    ‎  "type": "m3u8",
+‎      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8",
+       "logo": ""
+    ‎},
+    {
       "id": "bd_7",
       "name": "একাত্তর টিভি",
       "category": "বাংলাদেশী চ্যানেল",
