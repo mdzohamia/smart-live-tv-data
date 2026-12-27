@@ -90,6 +90,14 @@
 },
 
     {
+  "id": "banglavision_1",
+  "name": "বাংলা ভিশন",
+  "category": "বাংলাদেশী চ্যানেল",
+  "type": "youtube",
+  "url": "https://www.youtube.com/@banglavisionlive/live",
+  "logo": ""
+},
+    {
       "id": "bd_11",
       "name": "ডিবিসি নিউজ",
       "category": "বাংলাদেশী চ্যানেল",
