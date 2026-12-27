@@ -178,6 +178,14 @@
   "logo": ""
 },
     {
+  "id": "bd_26",
+  "name": "জি বাংলা (Zee Bangla)",
+  "category": "বাংলাদেশী চ্যানেল",
+  "type": "m3u8",
+  "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8",
+  "logo": ""
+},
+    {
       "id": "intl_53",
       "name": "ফ্রান্স ২৪ ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
