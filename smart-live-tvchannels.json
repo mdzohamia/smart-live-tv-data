@@ -223,6 +223,64 @@
       "type": "m3u8",
       "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
       "logo": ""
-    }
+    },
+
+   
+  {
+    "name": "Cocomelon - Nursery Rhymes",
+    "id": "cocomelon",
+    "type": "youtube",
+    "channelId": "UCbCmjCuTUZos6Inko4u57UQ",
+    "url": "https://www.youtube.com/embed/live_stream?channel=UCbCmjCuTUZos6Inko4u57UQ"
+  },
+  {
+    "name": "ChuChu TV Nursery Rhymes & Kids Songs",
+    "id": "chuchu-tv",
+    "type": "youtube",
+    "channelId": "UCBnZ16ahKA2DZ_T5W0FPUXg",
+    "url": "https://www.youtube.com/embed/live_stream?channel=UCBnZ16ahKA2DZ_T5W0FPUXg"
+  },
+  {
+    "name": "Little Baby Bum - Nursery Rhymes & Kids Songs",
+    "id": "little-baby-bum",
+    "type": "youtube",
+    "channelId": "UCKAqou7V9FAWXpZd9xtOg3Q",
+    "url": "https://www.youtube.com/embed/live_stream?channel=UCKAqou7V9FAWXpZd9xtOg3Q"
+  },
+  {
+    "name": "Masha and The Bear",
+    "id": "masha-and-the-bear",
+    "type": "youtube",
+    "channelId": "UCu59yAFE8fM0sVNTipR4edw",
+    "url": "https://www.youtube.com/embed/live_stream?channel=UCu59yAFE8fM0sVNTipR4edw"
+  },
+  {
+    "name": "Bengali Fairy Tales",
+    "id": "bengali-fairy-tales",
+    "type": "youtube",
+    "channelId": "UCi4vAMDUfdAA5anI47umOxg",
+    "url": "https://www.youtube.com/embed/live_stream?channel=UCi4vAMDUfdAA5anI47umOxg"
+  },
+  {
+    "name": "Infobells - Bangla",
+    "id": "infobells-bangla",
+    "type": "youtube",
+    "channelId": "UC3UEesgrynoacQj_sjL73lg",
+    "url": "https://www.youtube.com/embed/live_stream?channel=UC3UEesgrynoacQj_sjL73lg"
+  },
+  {
+    "name": "Sony YAY! Bangla",
+    "id": "sony-yay-bangla",
+    "type": "youtube",
+    "channelId": "UCdIoazuusB0qK-Pi7Hxfcjw",
+    "url": "https://www.youtube.com/embed/live_stream?channel=UCdIoazuusB0qK-Pi7Hxfcjw"
+  },
+  {
+    "name": "Kiddiestv Bangla",
+    "id": "kiddiestv-bangla",
+    "type": "youtube",
+    "channelId": "UC6Ce0W_c7mCNu87Qnx4ZNaw",
+    "url": "https://www.youtube.com/embed/live_stream?channel=UC6Ce0W_c7mCNu87Qnx4ZNaw"
+  }
   ]
 }
