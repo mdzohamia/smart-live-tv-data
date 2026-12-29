@@ -223,8 +223,79 @@
       "type": "m3u8",
       "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
       "logo": ""
-    }
-
+    },
+{
+  "id": "kids_1",
+  "name": "Cocomelon",
+  "category": "কার্টুন ও খেলাধুলা",
+  "type": "youtube_playlist",
+  "url": "UUbCmjCuTUZos6Inko4u57UQ",
+  "logo": ""
+},
+{
+  "id": "kids_2",
+  "name": "ChuChu TV",
+  "category": "কার্টুন ও খেলাধুলা",
+  "type": "youtube_playlist",
+  "url": "UUBnZ16ahKA2DZ_T5W0FPUXg",
+  "logo": ""
+},
+{
+  "id": "kids_3",
+  "name": "ChuChuTV Bangla",
+  "category": "কার্টুন ও খেলাধুলা",
+  "type": "youtube_playlist",
+  "url": "UUZnCV45w02X0cMqO9c6LIlw",
+  "logo": ""
+},
+{
+  "id": "kids_4",
+  "name": "Little Baby Bum",
+  "category": "কার্টুন ও খেলাধুলা",
+  "type": "youtube_playlist",
+  "url": "UUKAqou7V9FAWXpZd9xtOg3Q",
+  "logo": ""
+},
+{
+  "id": "kids_5",
+  "name": "Masha and The Bear",
+  "category": "কার্টুন ও খেলাধুলা",
+  "type": "youtube_playlist",
+  "url": "UUu59yAFE8fM0sVNTipR4edw",
+  "logo": ""
+},
+{
+  "id": "kids_6",
+  "name": "Bengali Fairy Tales",
+  "category": "কার্টুন ও খেলাধুলা",
+  "type": "youtube_playlist",
+  "url": "UUi4vAMDUfdAA5anI47umOxg",
+  "logo": ""
+},
+{
+  "id": "kids_7",
+  "name": "Infobells Bangla",
+  "category": "কার্টুন ও খেলাধুলা",
+  "type": "youtube_playlist",
+  "url": "UU3UEesgrynoacQj_sjL73lg",
+  "logo": ""
+},
+{
+  "id": "kids_8",
+  "name": "Sony YAY! Bangla",
+  "category": "কার্টুন ও খেলাধুলা",
+  "type": "youtube_playlist",
+  "url": "UUdIoazuusB0qK-Pi7Hxfcjw",
+  "logo": ""
+},
+{
+  "id": "kids_9",
+  "name": "Kiddiestv Bangla",
+  "category": "কার্টুন ও খেলাধুলা",
+  "type": "youtube_playlist",
+  "url": "UU6Ce0W_c7mCNu87Qnx4ZNaw",
+  "logo": ""
+}
 
    
   ]
