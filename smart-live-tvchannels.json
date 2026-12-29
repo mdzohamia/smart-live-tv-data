@@ -281,6 +281,15 @@
     "type": "youtube",
     "channelId": "UC6Ce0W_c7mCNu87Qnx4ZNaw",
     "url": "https://www.youtube.com/embed/live_stream?channel=UC6Ce0W_c7mCNu87Qnx4ZNaw"
-  }
+  },
+{
+  "name": "Nexus TV",
+  "id": "nexus-tv",
+  "type": "youtube",
+  "channelId": "UCN1qq0wbml0AztBgQfaLgGA",
+  "logo": "https://yt3.googleusercontent.com/ytc/AIdro_k-etc",
+  "url": "https://www.youtube.com/embed/live_stream?channel=UCN1qq0wbml0AztBgQfaLgGA"
+}
+    
   ]
 }
