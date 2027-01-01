@@ -5,36 +5,20 @@
     "click_url": ""
   },
   "channels": [
-{
-  "id": "somoy_tv",
-  "name": "SOMOY TV",
-  "category": "বাংলাদেশী চ্যানেল",
-  "type": "youtube",
-  "url": "UCxHoBXkY88Tb8z1Ssj6CWsQ",
-  "logo": ""
-},
+    {
+      "id": "somoy_tv",
+      "name": "SOMOY TV",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "youtube",
+      "url": "UCxHoBXkY88Tb8z1Ssj6CWsQ",
+      "logo": ""
+    },
     {
       "id": "bd_2",
       "name": "যমুনা টিভি",
       "category": "বাংলাদেশী চ্যানেল",
       "type": "youtube",
       "url": "UCN6sm8iHiPd0cnoUardDAnw",
-      "logo": ""
-    },
-    {
-      "id": "bd_3",
-      "name": "একুশে টিভি (ETV)",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "m3u8",
-      "url": "https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream2.m3u8",
-      "logo": ""
-    },
-    {
-      "id": "bd_4",
-      "name": "মাদানী চ্যানেল বাংলা",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "m3u8",
-      "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8",
       "logo": ""
     },
     {
@@ -61,89 +45,6 @@
       "url": "UCtqvtAVmad5zywaziN6CbfA",
       "logo": ""
     },
-   {
-  "id": "bd_8",
-  "name": "বৈশাখী টিভি (Boishakhi tv)",
-  "category": "বাংলাদেশী চ্যানেল",
-  "type": "m3u8",
-  "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8",
-  "logo": ""
-},
-
-{
-  "id": "bd_9",
-  "name": "আনন্দ টিভি (Ananda tv)",
-  "category": "বাংলাদেশী চ্যানেল",
-  "type": "m3u8",
-  "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8",
-  "logo": ""
-},
- 
-    
-{
-  "id": "bd_10",
-  "name": "মুভি বাংলা (muvi bangla)",
-  "category": "বাংলাদেশী চ্যানেল",
-  "type": "m3u8",
-  "url": "http://alvetv.com/moviebanglatv/8080/index.m3u8",
-  "logo": ""
-},
-{
-  "id": "bd_20",
-  "name": "মাই টিভি (MY TV)",
-  "category": "বাংলাদেশী চ্যানেল",
-  "type": "m3u8",
-  "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8",
-  "logo": ""
-},
-{
-  "id": "bd_21",
-  "name": "আর টিভি (R TV)",
-  "category": "বাংলাদেশী চ্যানেল",
-  "type": "m3u8",
-  "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8",
-  "logo": ""
-},
-{
-  "id": "bd_22",
-  "name": "জি টিভি (G TV)",
-  "category": "বাংলাদেশী চ্যানেল",
-  "type": "m3u8",
-  "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8",
-  "logo": ""
-},
-{
-  "id": "bd_23",
-  "name": "চ্যানেল এস (Channel S)",
-  "category": "বাংলাদেশী চ্যানেল",
-  "type": "m3u8",
-  "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8",
-  "logo": ""
-},
-{
-  "id": "bd_24",
-  "name": "প্রবাসী টিভি নিউজ (Probashi TV News)",
-  "category": "বাংলাদেশী চ্যানেল",
-  "type": "m3u8",
-  "url": "http://158.69.24.53:8080/probashi_tv/index.m3u8",
-  "logo": ""
-},
- {
-  "id": "bd_28",
-  "name": "পিস টিভি (Peace TV Bangla)",
-  "category": "বাংলাদেশী চ্যানেল",
-  "type": "m3u8",
-  "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8",
-  "logo": ""
-},   
-{
-  "id": "banglavision_1",
-  "name": "বাংলা ভিশন",
-  "category": "বাংলাদেশী চ্যানেল",
-  "type": "m3u8",
-  "url": "https://tvsen6.aynaott.com/banglavision/index.m3u8",
-  "logo": ""
-},
     {
       "id": "bd_11",
       "name": "ডিবিসি নিউজ",
@@ -152,13 +53,84 @@
       "url": "UCUvXoiDEKI8VZJrr58g4VAw",
       "logo": ""
     },
-  
+    {
+      "id": "bd_news24",
+      "name": "নিউজ২৪ (NEWS24)",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "youtube",
+      "url": "UCPREnbhKQP-hsVfsfKP-mCw",
+      "logo": ""
+    },
+    {
+      "id": "bd_3",
+      "name": "একুশে টিভি (ETV)",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "m3u8",
+      "url": "https://ekusheyserver.com",
+      "logo": ""
+    },
+    {
+      "id": "bd_4",
+      "name": "মাদানী চ্যানেল বাংলা",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "m3u8",
+      "url": "https://madanichannel.tv",
+      "logo": ""
+    },
+    {
+      "id": "bd_8",
+      "name": "বৈশাখী টিভি (Boishakhi TV)",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "youtube",
+      "url": "UC1Pf2aT9-C2k9k-2820L36A",
+      "logo": ""
+    },
+    {
+      "id": "bd_21",
+      "name": "আর টিভি (RTV)",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "youtube",
+      "url": "UC2P5Fd5g41pNRwc precautionary",
+      "logo": ""
+    },
+    {
+      "id": "bd_atn",
+      "name": "এটিএন নিউজ (ATN News)",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "youtube",
+      "url": "UCKl5c8n2g74k7e5a0N_4g3w",
+      "logo": ""
+    },
+    {
+      "id": "bd_channel_i",
+      "name": "চ্যানেল আই (Channel i)",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "youtube",
+      "url": "UC8NcXmg3A3f2a5y9s34532A",
+      "logo": ""
+    },
+    {
+      "id": "bd_ntv",
+      "name": "এনটিভি (NTV)",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "youtube",
+      "url": "UC0V3I_9C8v2a5y9s34532A",
+      "logo": ""
+    },
+    {
+      "id": "bd_28",
+      "name": "পিস টিভি (Peace TV Bangla)",
+      "category": "বাংলাদেশী চ্যানেল",
+      "type": "m3u8",
+      "url": "https://erbvr.com",
+      "logo": ""
+    },
     {
       "id": "intl_51",
       "name": "আল জাজিরা ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
       "type": "m3u8",
-      "url": "https://live-hls-web-aje.getaj.net/AJE/index.m3u8",
+      "url": "https://getaj.net",
       "logo": ""
     },
     {
@@ -166,39 +138,15 @@
       "name": "ডয়চে ভেলে (DW)",
       "category": "আন্তর্জাতিক চ্যানেল",
       "type": "m3u8",
-      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
+      "url": "https://akamaized.net",
       "logo": ""
     },
-    {
-  "id": "bd_25",
-  "name": "স্টার জলসা (Star Jalsha)",
-  "category": "আন্তর্জাতিক চ্যানেল",
-  "type": "m3u8",
-  "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8",
-  "logo": ""
-},
-    {
-  "id": "bd_26",
-  "name": "জি বাংলা (Zee Bangla)",
-  "category": "আন্তর্জাতিক চ্যানেল",
-  "type": "m3u8",
-  "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8",
-  "logo": ""
-},
-    {
-  "id": "bd_27",
-  "name": "বিটিএল টিভি (BTL TV)",
-  "category": "আন্তর্জাতিক চ্যানেল",
-  "type": "m3u8",
-  "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
-  "logo": ""
-},
     {
       "id": "intl_53",
       "name": "ফ্রান্স ২৪ ইংলিশ",
       "category": "আন্তর্জাতিক চ্যানেল",
       "type": "m3u8",
-      "url": "https://static.france24.com/live/F24_EN_HI_HLS/live_web.m3u8",
+      "url": "https://france24.com",
       "logo": ""
     },
     {
@@ -206,7 +154,31 @@
       "name": "টিআরটি ওয়ার্ল্ড",
       "category": "আন্তর্জাতিক চ্যানেল",
       "type": "m3u8",
-      "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+      "url": "https://trt.com.tr",
+      "logo": ""
+    },
+    {
+      "id": "intl_sky",
+      "name": "Sky News",
+      "category": "আন্তর্জাতিক চ্যানেল",
+      "type": "youtube",
+      "url": "UCoMdktPbSTixAyNGwb-UYkQ",
+      "logo": ""
+    },
+    {
+      "id": "intl_euronews",
+      "name": "Euronews English",
+      "category": "আন্তর্জাতিক চ্যানেল",
+      "type": "youtube",
+      "url": "UCSrZ3UV4jOidv8ppoVuvW9Q",
+      "logo": ""
+    },
+    {
+      "id": "intl_nasa",
+      "name": "NASA Live",
+      "category": "আন্তর্জাতিক চ্যানেল",
+      "type": "youtube",
+      "url": "UCLA_DiR1FfKNvjuUpBHmylQ",
       "logo": ""
     },
     {
@@ -214,114 +186,120 @@
       "name": "Red Bull TV (Sports)",
       "category": "কার্টুন ও খেলাধুলা",
       "type": "m3u8",
-      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
+      "url": "https://akamaized.net",
       "logo": ""
     },
-{
-  "id": "kids_1",
-  "name": "Cocomelon",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube_playlist",
-  "url": "PLT1rvk7Trkw6-eCetnOs60kLGdmcHhyj0",
-  "logo": ""
-},
-{
-  "id": "kids_2",
-  "name": "ChuChu TV",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube_playlist",
-  "url": "PLV-cxl3VSwWHa83pPHIealm1vg0Cdp3aZ",
-  "logo": ""
-},
-{
-  "id": "kids_3",
-  "name": "ChuChuTV Bangla",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube_playlist",
-  "url": "UUZnCV45w02X0cMqO9c6LIlw",
-  "logo": ""
-},
-{
-  "id": "kids_4",
-  "name": "Little Baby Bum",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube_playlist",
-  "url": "UUKAqou7V9FAWXpZd9xtOg3Q",
-  "logo": ""
-},
-{
-  "id": "kids_5",
-  "name": "Masha and The Bear",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube_playlist",
-  "url": "UUu59yAFE8fM0sVNTipR4edw",
-  "logo": ""
-},
-{
-  "id": "kids_6",
-  "name": "Bengali Fairy Tales",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube_playlist",
-  "url": "UUi4vAMDUfdAA5anI47umOxg",
-  "logo": ""
-},
-{
-  "id": "kids_7",
-  "name": "Infobells Bangla",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube_playlist",
-  "url": "UU3UEesgrynoacQj_sjL73lg",
-  "logo": ""
-},
-{
-  "id": "kids_8",
-  "name": "Sony YAY! Bangla",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube_playlist",
-  "url": "UUdIoazuusB0qK-Pi7Hxfcjw",
-  "logo": ""
-},
-{
-  "id": "kids_9",
-  "name": "Kiddiestv Bangla",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube_playlist",
-  "url": "UU6Ce0W_c7mCNu87Qnx4ZNaw",
-  "logo": ""
-},
-{
-  "id": "sports_icc",
-  "name": "ICC",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube",
-  "url": "UCt2JXOLNxqry7B_4rRZME3Q",
-  "logo": ""
-},
-
-{
-  "id": "sports_tsports",
-  "name": "T Sports",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube",
-  "url": "UC2t9imwIR7xlDfma3CmRKJQ",
-  "logo": ""
-},
-{
-  "id": "sports_rabbithole",
-  "name": "Rabbitholebd Sports",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube",
-  "url": "UCNU0Vv6U1xZS82cIQrgDeqw",
-  "logo": ""
-},
-{
-  "id": "sports_gtv",
-  "name": "GTV Sports",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube",
-  "url": "UCXuHIkEezOy_b1pnkN0-TIg",
-  "logo": ""
-}
-   
+    {
+      "id": "sports_tsports",
+      "name": "T Sports",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube",
+      "url": "UC2t9imwIR7xlDfma3CmRKJQ",
+      "logo": ""
+    },
+    {
+      "id": "sports_icc",
+      "name": "ICC",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube",
+      "url": "UCt2JXOLNxqry7B_4rRZME3Q",
+      "logo": ""
+    },
+    {
+      "id": "sports_rabbithole",
+      "name": "Rabbitholebd Sports",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube",
+      "url": "UCNU0Vv6U1xZS82cIQrgDeqw",
+      "logo": ""
+    },
+    {
+      "id": "sports_gtv",
+      "name": "GTV Sports",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube",
+      "url": "UCXuHIkEezOy_b1pnkN0-TIg",
+      "logo": ""
+    },
+    {
+      "id": "sports_fifa",
+      "name": "FIFA",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube",
+      "url": "UCpcTrdyTHFkTkle1e92a35g",
+      "logo": ""
+    },
+    {
+      "id": "kids_1",
+      "name": "Cocomelon",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube_playlist",
+      "url": "PLT1rvk7Trkw6-eCetnOs60kLGdmcHhyj0",
+      "logo": ""
+    },
+    {
+      "id": "kids_2",
+      "name": "ChuChu TV",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube_playlist",
+      "url": "PLV-cxl3VSwWHa83pPHIealm1vg0Cdp3aZ",
+      "logo": ""
+    },
+    {
+      "id": "kids_3",
+      "name": "ChuChuTV Bangla",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube_playlist",
+      "url": "UUZnCV45w02X0cMqO9c6LIlw",
+      "logo": ""
+    },
+    {
+      "id": "kids_4",
+      "name": "Little Baby Bum",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube_playlist",
+      "url": "UUKAqou7V9FAWXpZd9xtOg3Q",
+      "logo": ""
+    },
+    {
+      "id": "kids_5",
+      "name": "Masha and The Bear",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube_playlist",
+      "url": "UUu59yAFE8fM0sVNTipR4edw",
+      "logo": ""
+    },
+    {
+      "id": "kids_6",
+      "name": "Bengali Fairy Tales",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube_playlist",
+      "url": "UUi4vAMDUfdAA5anI47umOxg",
+      "logo": ""
+    },
+    {
+      "id": "kids_7",
+      "name": "Infobells Bangla",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube_playlist",
+      "url": "UU3UEesgrynoacQj_sjL73lg",
+      "logo": ""
+    },
+    {
+      "id": "kids_8",
+      "name": "Sony YAY! Bangla",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube_playlist",
+      "url": "UUdIoazuusB0qK-Pi7Hxfcjw",
+      "logo": ""
+    },
+    {
+      "id": "kids_9",
+      "name": "Kiddiestv Bangla",
+      "category": "কার্টুন ও খেলাধুলা",
+      "type": "youtube_playlist",
+      "url": "UU6Ce0W_c7mCNu87Qnx4ZNaw",
+      "logo": ""
+    }
   ]
 }
