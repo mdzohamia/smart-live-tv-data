@@ -5,14 +5,14 @@
     "click_url": ""
   },
   "channels": [
-    {
-      "id": "bd_1",
-      "name": "সময় টিভি",
-      "category": "বাংলাদেশী চ্যানেল",
-      "type": "youtube",
-      "url": "UCxHoBXkY88Tb8z1Ssj6CWsQ",
-      "logo": ""
-    },
+ {
+  "id": "somoy_tv",
+  "name": "Somoy TV",
+  "category": "বাংলাদেশী চ্যানেল",
+  "type": "youtube",
+  "url": "BNb_--66N70",
+  "logo": ""
+}
     {
       "id": "bd_2",
       "name": "যমুনা টিভি",
@@ -152,14 +152,7 @@
       "url": "UCUvXoiDEKI8VZJrr58g4VAw",
       "logo": ""
     },
-    {
-      "id": "isl_50",
-      "name": "Peace TV Bangla",
-      "category": "ইসলামিক চ্যানেল",
-      "type": "m3u8",
-      "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8",
-      "logo": ""
-    },
+  
     {
       "id": "intl_51",
       "name": "আল জাজিরা ইংলিশ",
@@ -179,7 +172,7 @@
     {
   "id": "bd_25",
   "name": "স্টার জলসা (Star Jalsha)",
-  "category": "বাংলাদেশী চ্যানেল",
+  "category": "আন্তর্জাতিক চ্যানেল",
   "type": "m3u8",
   "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8",
   "logo": ""
@@ -187,7 +180,7 @@
     {
   "id": "bd_26",
   "name": "জি বাংলা (Zee Bangla)",
-  "category": "বাংলাদেশী চ্যানেল",
+  "category": "আন্তর্জাতিক চ্যানেল",
   "type": "m3u8",
   "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8",
   "logo": ""
@@ -195,7 +188,7 @@
     {
   "id": "bd_27",
   "name": "বিটিএল টিভি (BTL TV)",
-  "category": "বাংলাদেশী চ্যানেল",
+  "category": "আন্তর্জাতিক চ্যানেল",
   "type": "m3u8",
   "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
   "logo": ""
@@ -304,30 +297,7 @@
   "url": "UCt2JXOLNxqry7B_4rRZME3Q",
   "logo": ""
 },
-{
-  "id": "sports_afc",
-  "name": "AFC",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube",
-  "url": "UCJD_ajImG_lpeuK6WTvYI0A",
-  "logo": ""
-},
-{
-  "id": "sports_fifa",
-  "name": "FIFA",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube",
-  "url": "UCpcTrCXblq78GZrTUTLWeBw",
-  "logo": ""
-},
-{
-  "id": "sports_laliga",
-  "name": "LaLiga EA SPORTS",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube",
-  "url": "UCTv-XvfzLX3i4IGWAm4sbmA",
-  "logo": ""
-},
+
 {
   "id": "sports_tsports",
   "name": "T Sports",
@@ -351,14 +321,7 @@
   "type": "youtube",
   "url": "UCXuHIkEezOy_b1pnkN0-TIg",
   "logo": ""
-},
-    {
-  "id": "sports_icc",
-  "name": "ICC",
-  "category": "কার্টুন ও খেলাধুলা",
-  "type": "youtube",
-  "url": "UCt2JXOLNxqry7B_4rRZME3Q",
-  "logo": ""
+}
 }
    
   ]
